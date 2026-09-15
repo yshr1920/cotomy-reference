@@ -7,6 +7,23 @@ description: Cotomy version history and architectural milestones.
 
 Cotomy version history and architectural milestones.
 
+### v2.0.7 (2026-09-12 04:46 UTC)
+
+Package: [npm](https://www.npmjs.com/package/cotomy/v/2.0.7)
+Downloads: [ZIP](https://github.com/yshr1920/cotomy/archive/refs/tags/v2.0.7.zip) | [TAR.GZ](https://github.com/yshr1920/cotomy/archive/refs/tags/v2.0.7.tar.gz)
+
+- Fixed form cleanup when an ancestor element is removed, including removal through a plain DOM ancestor.
+- Updated `CotomyWindow` to notify tracked descendants of removal, deduplicate notifications, and dispatch non-bubbling `removed` events so parent handlers are not invoked again for child removals.
+- Updated `CotomyPageController` to unregister forms using their registration ID while preserving a replacement form registered with the same ID.
+- Added regression coverage for direct and ancestor removal, duplicate notifications, reattached ancestors, moving descendants, and replacement forms.
+
+### v2.0.6 (2026-08-23 12:17 UTC)
+
+Package: [npm](https://www.npmjs.com/package/cotomy/v/2.0.6)
+Downloads: [ZIP](https://github.com/yshr1920/cotomy/archive/refs/tags/v2.0.6.zip) | [TAR.GZ](https://github.com/yshr1920/cotomy/archive/refs/tags/v2.0.6.tar.gz)
+
+- Added an explicit `rootDir: "./src"` to the base `tsconfig.json` for TypeScript 6 compatibility.
+
 ### v2.0.5 (2026-06-02 14:22 UTC)
 
 Package: [npm](https://www.npmjs.com/package/cotomy/v/2.0.5)
