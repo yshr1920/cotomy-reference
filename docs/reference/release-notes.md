@@ -7,6 +7,15 @@ description: Cotomy version history and architectural milestones.
 
 Cotomy version history and architectural milestones.
 
+### v3.0.0 (2026-12-19)
+
+Package: [npm](https://www.npmjs.com/package/cotomy/v/3.0.0)
+Downloads: [ZIP](https://github.com/yshr1920/cotomy/archive/refs/tags/v3.0.0.zip) | [TAR.GZ](https://github.com/yshr1920/cotomy/archive/refs/tags/v3.0.0.tar.gz)
+
+- Upgraded the build toolchain to TypeScript 7.1.2 and ts-loader 10.
+- **Breaking change for source builds:** Node.js 22.12.0 or later is now required.
+- No changes to the public API or runtime behavior compared with v2.0.7.
+
 ### v2.0.7 (2026-09-12 04:46 UTC)
 
 Package: [npm](https://www.npmjs.com/package/cotomy/v/2.0.7)
