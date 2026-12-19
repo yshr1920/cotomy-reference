@@ -7,6 +7,16 @@ description: Cotomy version history and architectural milestones.
 
 Cotomy version history and architectural milestones.
 
+### v3.0.1 (2026-12-19)
+
+Package: [npm](https://www.npmjs.com/package/cotomy/v/3.0.1)
+Downloads: [ZIP](https://github.com/yshr1920/cotomy/archive/refs/tags/v3.0.1.zip) | [TAR.GZ](https://github.com/yshr1920/cotomy/archive/refs/tags/v3.0.1.tar.gz)
+
+- **Security fix:** Fixed a potential DOM XSS risk in the `mail`, `tel`, and `url` renderers when rendering untrusted values.
+- The same potential risk has also been reported in v2.0.7. Users of v3.0.0 and v2.0.7 are encouraged to upgrade to v3.0.1 or later.
+- Only the latest release is supported. The v2.x line is no longer maintained and will not receive a backported fix for this issue.
+- When upgrading from v2.x, source builds require Node.js 22.12.0 or later, as introduced in v3.0.0.
+
 ### v3.0.0 (2026-12-19)
 
 Package: [npm](https://www.npmjs.com/package/cotomy/v/3.0.0)
@@ -20,6 +30,8 @@ Downloads: [ZIP](https://github.com/yshr1920/cotomy/archive/refs/tags/v3.0.0.zip
 
 Package: [npm](https://www.npmjs.com/package/cotomy/v/2.0.7)
 Downloads: [ZIP](https://github.com/yshr1920/cotomy/archive/refs/tags/v2.0.7.zip) | [TAR.GZ](https://github.com/yshr1920/cotomy/archive/refs/tags/v2.0.7.tar.gz)
+
+**Security notice:** A potential DOM XSS risk has been reported in the `mail`, `tel`, and `url` renderers when rendering untrusted values. Upgrade to v3.0.1 or later. The v2.x line is no longer maintained and will not receive a fix for this issue.
 
 - Fixed form cleanup when an ancestor element is removed, including removal through a plain DOM ancestor.
 - Updated `CotomyWindow` to notify tracked descendants of removal, deduplicate notifications, and dispatch non-bubbling `removed` events so parent handlers are not invoked again for child removals.
